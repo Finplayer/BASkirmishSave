@@ -1,0 +1,7 @@
+bin/
+obj/
+*.user
+.vs/
+# Game and MelonLoader assemblies must never be committed
+refs/
+*.zip
