@@ -6,7 +6,7 @@ Save and load **solo Skirmish games against AI** in Broken Arrow.
 
 The game's own save system (added in 1.5.0) only works in the campaign and single-player scenarios. Skirmish runs through a game server even when you play alone, so the Save button is hidden. This mod starts a solo Skirmish **locally on your PC** using a launch path that already exists in the game. The game's own **Esc → Saves** menu then works as it does in the campaign.
 
-Version 1.0.0. Tested with game version 1.5.0.1 and MelonLoader 0.7.3.
+Version 1.0.0. **Game version: 1.5.x** (tested on 1.5.0.1, with MelonLoader 0.7.3). Does not work on versions before 1.5.0, which have no save system.
 
 ## Download
 
