@@ -8,6 +8,10 @@ The game's own save system (added in 1.5.0) only works in the campaign and singl
 
 Version 1.0.0. Tested with game version 1.5.0.1 and MelonLoader 0.7.3.
 
+## Download
+
+**[Download the latest version](https://github.com/Finplayer/BASkirmishSave/releases/latest)**: get `BASkirmishSave-<version>.zip` under Assets. Read the anti-cheat section below before installing.
+
 ## Important: anti-cheat
 
 - **Start the game with Steam's "anticheat off" launch option** (Steam → Play → anticheat off). The mod does not work with EasyAntiCheat, and EAC will not start while MelonLoader is installed.
